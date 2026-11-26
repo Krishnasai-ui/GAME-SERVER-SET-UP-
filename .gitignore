@@ -1,0 +1,39 @@
+# Secrets and local-only configuration
+.env
+.env.*
+!.env.example
+*credentials*
+*secret*
+*token*
+*private-key*
+
+# Game data, worlds, backups, and server installations
+world/
+worlds/
+saves/
+Pal/
+Saved/
+backups/
+backup/
+*.zip
+*.7z
+*.rar
+*.jar
+*.exe
+*.dll
+*.log
+crash-reports/
+logs/
+server.properties
+eula.txt
+whitelist.json
+ops.json
+banned-players.json
+banned-ips.json
+
+# Local/editor and operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/

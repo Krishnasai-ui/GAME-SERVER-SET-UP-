@@ -1,17 +1,17 @@
-# Per-computer status sheet
+# Local host record template
 
-Fill this in locally for each host. Keep actual private addresses, credentials, account details, and tunnel secrets in a password manager—not a shared or public repository.
+Make a private copy of this file outside the Git repository before filling it in. Do not commit a completed copy. Keep credentials, private panel addresses, tunnel details, and player information in a password manager or another secure local store.
 
-| Component | Purpose and verification | Local value |
+| Component | What to verify | Private local record |
 | --- | --- | --- |
-| Windows and hardware | Settings → System → About; Task Manager; This PC | Windows build: ____ · CPU/RAM: ____ · GPU: ____ · Free disk: ____ |
-| Minecraft Java | Ready log, exact version/loader, test join, clean stop | `[SERVER_FOLDER]`: ____ · Version/loader: ____ · World: ____ · Port/protocol: ____ |
-| Minecraft backup | Timestamp, size/file count, separate storage, test restore | Destination: ____ · Last verified: ____ |
-| Palworld | Executable/version present, ready/listening log, test client, clean stop | `[SERVER_FOLDER]`: ____ · Version: ____ · Save path: ____ · Port/protocol: ____ |
-| MCSManager | Service status, private panel response, correct instance paths | `[PANEL_FOLDER]`: ____ · `[PRIVATE_PANEL_ADDRESS]`: ____ |
-| Private administration | Owner device access only; panel not public | Method: ____ · Trusted devices: ____ |
-| Friend game access | Tunnel/forward online; local and outside-network tests succeed | `[GAME_JOIN_ADDRESS]`: ____ · `[GAME_PORT]`: ____ · Protocol: ____ |
-| Startup behavior | After sign-in/reboot, check panel, browser, and game process states | Panel auto-start: ____ · Games auto-start: ____ |
-| Versions and mods | Confirm current release pages and startup logs | `[CLIENT_VERSION]`: ____ · Mods/plugins: ____ |
+| Windows and hardware | Windows build, CPU/RAM, free disk, power and cooling | Windows: ____ · CPU/RAM: ____ · Free disk: ____ |
+| Minecraft Java | Ready log, exact game/server version, loader, test join, clean stop | Version/loader: ____ · World label: ____ · Last verified: ____ |
+| Minecraft backup | Stopped-state copy, timestamp, size, separate storage, restore test | Storage location label: ____ · Last verified: ____ |
+| Palworld | Server files present, version, ready/listening log, client test, clean stop | Installed: yes/no · Version: ____ · Last verified: ____ |
+| MCSManager | Service status, private panel response, instance paths | Folder label: ____ · Last verified: ____ |
+| Private administration | Owner device access only; panel is not public | Access method label: ____ · Devices checked: ____ |
+| Friend game access | Tunnel/forward online; local and outside-network tests | Provider/method: ____ · Last verified: ____ |
+| Startup behavior | After sign-in/reboot, verify panel, browser, and game process states | Panel auto-start: ____ · Games auto-start: ____ |
+| Versions and mods | Confirm official release pages and startup logs | Client version: ____ · Mods/plugins: ____ |
 
-Do not publish this filled-in sheet if it contains private information. Keep only the blank template in a shared repository.
+Use labels and verification dates here. Store actual addresses, credentials, account details, tunnel identifiers, and player details separately and privately.

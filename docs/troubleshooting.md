@@ -13,15 +13,7 @@ Use this order: confirm the host and process are running, read the complete rele
 | Version/mod incompatibility | Game, loader, API, mod/plugin, or client versions mismatch | Compare release metadata and inspect `requires`, loader, side, and dependency errors | Stop, back up, change one component, and roll back from known-good files if it fails |
 | Backup/restore fails | Live copy, wrong folder, incomplete copy, disk full, permissions, mismatched version | Check stopped state, timestamps, sizes/file counts, destination, free disk, test restore separately | Preserve source and backup; create another copy to separate storage; test restore in a new folder |
 
-## Lessons recorded from an earlier setup
-
-These observations are not universal diagnoses:
-
-- One Minecraft log contained `Failed to load datapacks` and `No key dimensions` / `No key seed` exceptions. The root cause was not established. Inspect the full first-failure context, world metadata, datapacks, and version compatibility; do not assume the world is disposable.
-- Chunky pre-generation produced substantial tick delay. Pausing the task and stopping the server cleanly preserved generated data and resumable task progress in that instance.
-- A live folder copy encountered a session-lock file. Stop the server cleanly before making backups.
-
-The remaining causes in the table are common diagnostic possibilities, not claims about any particular computer or confirmed fixes.
+The causes in the table are diagnostic possibilities, not claims about a particular computer or guaranteed fixes. For world or datapack errors, preserve the world and inspect the first relevant exception, world metadata, datapacks, and version compatibility before making changes. Never assume a world is disposable because startup failed.
 
 ## Capture useful diagnostics
 
